@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="BlazeDemo Automation Suite">
+
+    <test name="All Tests">
+
+        <classes>
+            <class name="com.tests.SmokeTest"/>
+            <class name="com.tests.NegativeTests"/>
+            <class name="com.tests.DataDrivenTest"/>
+        </classes>
+
+    </test>
+
+</suite>

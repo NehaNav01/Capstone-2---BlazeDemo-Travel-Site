@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BlazeDemo Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="All Tests(failed)">
+    <classes>
+      <class name="com.tests.NegativeTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="sameDepartureDestination"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.tests.NegativeTests -->
+      <class name="com.tests.DataDrivenTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="bookingWithMultipleUsers" invocation-numbers="1 2"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.tests.DataDrivenTest -->
+    </classes>
+  </test> <!-- All Tests(failed) -->
+</suite> <!-- Failed suite [BlazeDemo Automation Suite] -->
